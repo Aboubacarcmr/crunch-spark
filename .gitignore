@@ -1,0 +1,10 @@
+# Données téléchargées et journaux Spark : ils ne doivent pas être envoyés sur Git.
+data/pageviews/
+data/spark-events/
+
+# Fichiers Python locaux.
+__pycache__/
+*.py[cod]
+
+# Variables locales éventuelles.
+.env
